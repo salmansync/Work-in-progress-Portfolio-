@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+US+Modern:wght@100..400&display=swap" rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/b3f1bc1bba.js" crossorigin="anonymous"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <div id="scene-container"></div>
+    <div id="vignette"></div>
+
+    <div id="header">
+        <div class="container">
+            <nav>
+                <h1 class="logo">Salman</h1>
+                <ul id="sidemenu">
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                    <li><a href="#header" onclick="closemenu()">Home</a></li>
+                    <li><a href="#about" onclick="closemenu()">About</a></li>
+                    <li><a href="#services" onclick="closemenu()">Services</a></li>
+                    <li><a href="#portfolio" onclick="closemenu()">Portfolio</a></li>
+                    <li><a href="#journey" onclick="closemenu()">Journey</a></li>
+                    <li><a href="#corner" onclick="closemenu()">Corner</a></li>
+                    <li><a href="#contact" onclick="closemenu()">Contact</a></li>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <h3>Web Developer</h3>
+                <h1>Envisioning <br>tomorrow’s world: <br> <span id="name-cycle"></span><br>visionary journey.</h1>
+                <p id="typing-text">I’m a passionate Computer Science student specializing in <br>Software and Web Development, UI/UX Design, Animation, and <br>Graphic Design. Check out my projects and skills.</p>
+                <div class="card">
+                    <a href="#contact" class="batman-btn"> <span>SAY HELLO!</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="about"><div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="images/user (2).png" alt="Profile Picture">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>I am currently pursuing a diploma in computer science and technology.
+                    <br> I focus more on programming & learning. <br> • I’m currently working on exciting projects in software development. <br> • I’m continuously learning Python, Java, Web Development, and AI. <br> • Passionate about problem-solving, full-stack development, and open source.</p>
+
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links"onclick="opentab('experience')">Experience</p>
+                    <p class="tab-links"onclick="opentab('education')">Education</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>Frontend</span><br />HTML, CSS, JavaScript, React</li>
+                        <li><span>Backend</span><br />Node.js, Express</li>
+                        <li><span>Programming</span><br />Python, Java</li>
+                        <li><span>Design</span><br />UI/UX, Figma, Photoshop</li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>2026 - 2027</span><br>Internship at Govt. Graphic Arts Institute</li>
+                        <li><span>2025</span><br>IT Support Service, Level-3 NSDA</li>
+                        <li><span>2025</span><br>Web Design, Level-3 NSDA </li>
+                    </ul>
+                </div>
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>Ongoing</span><br />Self-learning Python, Java, Web Development & AI</li>
+                        <li><span>2023</span><br>Web app Development Course From Youtube</li>
+                        <li><span>2023-2026</span><br>Diploma in Computer Science & Technology From Govt. Graphic Arts Institute</li>
+                        <li><span>2022</span><br>SSC in Science From Nandina Govt. Pilot High School</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Design</h2>
+                    <p>I create modern, responsive, and visually appealing websites that deliver seamless user experiences. My designs focus on clean layouts, optimized performance, and unique branding to help businesses stand out online</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-crop-simple"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>I design intuitive and engaging user interfaces that enhance customer satisfaction and usability. By understanding user behavior, I craft experiences that are both aesthetically pleasing and easy to navigate.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-brands fa-app-store"></i>
+                    <h2>App Development</h2>
+                    <p>I develop high-quality, secure, and scalable mobile applications for both Android and iOS platforms. My apps are tailored to meet client needs while ensuring performance, reliability, and growth potential.</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/work-1.png" alt="Portfolio Website Project">
+                    <div class="layer">
+                        <h3>Portfolio Website</h3>
+                        <p>A modern personal portfolio with responsive design.</p>
+                        <a href="https://github.com/salmansync/Portfolio-Website"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-2.png" alt="Calculator App Project">
+                    <div class="layer">
+                        <h3>Calculator App</h3>
+                        <p>CustomTkinter based advanced calculator project.</p>
+                        <a href="https://github.com/salmansync/CustomTkinter_Calculator_All"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-3.png" alt="Agency Website Project">
+                    <div class="layer">
+                        <h3>Agency Website</h3>
+                        <p>Group project with multiple portfolios combined in one site.</p>
+                        <a href="https://github.com/salmansync/Agency_Website"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="https://github.com/salmansync" class="btn"><span>See more</span></a>
+        </div>
+    </div>
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p> <i class="fa-solid fa-paper-plane"></i> salmansync.now@gmail.com</p>
+                    <p> <i class="fa-solid fa-square-phone"></i> +8801609330596</p>
+                    <div class="social-icon">
+                        <a href="https://www.facebook.com/salmansync"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://github.com/salmansync"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.youtube.com/@sunixzo"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://www.linkedin.com/in/salmansync"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="images/my-cv.pdf" download class="btn btn2"><span>Download CV</span></a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2"><span>Submit</span></button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright ©Md. Salman Farsi. Made with <i class="fa-solid fa-heart"></i></p>
+        </div>
+    </div>
+
+
+    <script>
+        // --------------------------------------------------------------------------------------------------
+        // THREE.JS GALAXY EFFECT CODE (RE-INSERTED)
+        // --------------------------------------------------------------------------------------------------
+        // Starfield galaxy effect (THREE.JS)
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(55, window.innerWidth / window.innerHeight, 0.1, 1000);
+        camera.position.z = 3;
+
+        const renderer = new THREE.WebGLRenderer({
+            antialias: true,
+            alpha: true
+        });
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        document.getElementById('scene-container').appendChild(renderer.domElement);
+
+        function buildStarTexture(color1 = '#ffffff', color2 = 'rgba(0,0,0,0)') {
+            const size = 64;
+            const canvas = document.createElement('canvas');
+            canvas.width = canvas.height = size;
+            const ctx = canvas.getContext('2d');
+            const grad = ctx.createRadialGradient(size / 2, size / 2, 0, size / 2, size / 2, size / 2);
+            grad.addColorStop(0, color1);
+            grad.addColorStop(0.2, 'rgba(255,255,255,0.85)');
+            grad.addColorStop(0.4, 'rgba(255,100,100,0.4)');
+            grad.addColorStop(1, color2);
+            ctx.fillStyle = grad;
+            ctx.fillRect(0, 0, size, size);
+            return new THREE.CanvasTexture(canvas);
+        }
+        const starTex = buildStarTexture('#ffffff');
+
+        function createStars(total, spreadFactor = 10, sizeRange = [0.02, 0.1]) {
+            const positions = new Float32Array(total * 3);
+            const sizes = new Float32Array(total);
+            const colors = new Float32Array(total * 3);
+            for (let i = 0; i < total; i++) {
+                const i3 = i * 3;
+                const r = Math.random() * spreadFactor;
+                const theta = Math.random() * Math.PI * 2;
+                const y = (Math.random() - 0.5) * 1.0;
+                positions[i3] = Math.cos(theta) * r * (0.6 + Math.random() * 0.6);
+                positions[i3 + 1] = y;
+                positions[i3 + 2] = Math.sin(theta) * r * (0.6 + Math.random() * 0.6);
+                const t = Math.random();
+                if (t < 0.7) {
+                    const grey = 0.5 + Math.random() * 0.5;
+                    colors[i3] = grey;
+                    colors[i3 + 1] = grey;
+                    colors[i3 + 2] = grey;
+                } else if (t < 0.95) {
+                    colors[i3] = 1;
+                    colors[i3 + 1] = 1;
+                    colors[i3 + 2] = 1;
+                } else {
+                    colors[i3] = 1;
+                    colors[i3 + 1] = Math.random() * 0.5;
+                    colors[i3 + 2] = Math.random() * 0.3;
+                }
+                sizes[i] = Math.random() * (sizeRange[1] - sizeRange[0]) + sizeRange[0];
+            }
+            const g = new THREE.BufferGeometry();
+            g.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+            g.setAttribute('color', new THREE.BufferAttribute(colors, 3));
+            g.setAttribute('size', new THREE.BufferAttribute(sizes, 1)); // Custom attribute for size
+
+            const material = new THREE.PointsMaterial({
+                size: 0.03, // Base size
+                map: starTex,
+                alphaTest: 0.5,
+                transparent: true,
+                vertexColors: true, // Use colors from geometry
+                blending: THREE.AdditiveBlending,
+                sizeAttenuation: true
+            });
+
+            const points = new THREE.Points(g, material);
+            points.rotation.y = Math.random() * Math.PI * 2;
+            return points;
+        }
+
+        const stars1 = createStars(1500, 10, [0.03, 0.08]);
+        const stars2 = createStars(1000, 7, [0.05, 0.12]);
+        const stars3 = createStars(500, 5, [0.08, 0.15]);
+        stars2.rotation.y += Math.PI / 4;
+        stars3.rotation.y -= Math.PI / 4;
+
+        scene.add(stars1);
+        scene.add(stars2);
+        scene.add(stars3);
+
+        const scrollSpeed = 0.00005; // Base speed
+        const animate = () => {
+            requestAnimationFrame(animate);
+
+            // Rotate star groups slowly
+            stars1.rotation.y += scrollSpeed * 0.5;
+            stars2.rotation.y += scrollSpeed * 1.5;
+            stars3.rotation.y += scrollSpeed * 2.5;
+
+            renderer.render(scene, camera);
+        };
+
+        animate();
+
+        window.addEventListener('resize', () => {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        });
+
+        // --------------------------------------------------------------------------------------------------
+        // GENERAL JAVASCRIPT LOGIC (Tab and Menu logic kept)
+        // --------------------------------------------------------------------------------------------------
+        var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu(){
+            // Use the CSS class for opening the menu
+            sidemenu.classList.add('open');
+            // CRITICAL: Prevent background scrolling when menu is open
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closemenu(){
+            // Use the CSS class for closing the menu
+            sidemenu.classList.remove('open');
+            // Re-enable background scrolling
+            document.body.style.overflow = '';
+        }
+
+        // Tab logic (Skills/Experience/Education)
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            // Fix for event propagation in older environments
+            if (event && event.currentTarget) {
+                event.currentTarget.classList.add("active-link");
+            }
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+
+        // Google Sheet Form Submission Logic (Keeping original script structure)
+        // NOTE: The 'scriptURL' variable is missing. You must define this variable
+        // with your Google Sheet Web App URL for the form to work.
+        const scriptURL = 'YOUR_GOOGLE_SHEET_WEB_APP_URL_HERE';
+        const form = document.forms['submit-to-google-sheet']
+        const msg = document.getElementById("msg")
+
+        form.addEventListener('submit', e => {
+            e.preventDefault()
+            fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+                .then(response => {
+                    msg.innerHTML = "Message Sent Successfully!"
+                    setTimeout(function(){
+                        msg.innerHTML = ""
+                    }, 5000)
+                    form.reset()
+                })
+                .catch(error => console.error('Error!', error.message))
+        })
+        document.addEventListener("DOMContentLoaded", () => {
+    const container = document.getElementById("typing-text");
+
+    // --- SETUP ---
+    const rawHTML = container.innerHTML;
+    const lines = rawHTML.split(/<br\s*\/?>/i);
+    container.innerHTML = "";
+
+    // Japanese Katakana for the effect
+    const katakana = "アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲン";
+
+    lines.forEach((lineText, index) => {
+        const cleanText = lineText.replace(/\n/g, "");
+
+        for (let char of cleanText) {
+            let span = document.createElement("span");
+            span.dataset.value = char; // Remember the real letter
+
+            if (char === " ") {
+                span.innerHTML = "&nbsp;";
+            } else {
+                span.textContent = char;
+            }
+            span.className = "char";
+            container.appendChild(span);
+        }
+
+        if (index < lines.length - 1) {
+            container.appendChild(document.createElement("br"));
+        }
+    });
+
+    const cursor = document.createElement("span");
+    cursor.className = "cursor-bar blinking";
+    container.appendChild(cursor);
+
+    // --- ANIMATION ---
+    const charSpans = container.querySelectorAll(".char");
+    let charIndex = 0;
+    let isDeleting = false;
+
+    // SPEEDS
+    const waitTime = 3000; // Wait 3s at the end
+    const eraseSpeed = 20; // Fast delete
+
+    function loop() {
+        // Move Cursor Logic
+        if (charIndex > 0) {
+            charSpans[charIndex - 1].after(cursor);
+        } else {
+            container.prepend(cursor);
+        }
+
+        if (!isDeleting) {
+            // --- TYPING PHASE ---
+            cursor.classList.remove("blinking");
+            cursor.classList.add("typing");
+
+            if (charIndex < charSpans.length) {
+                const currentSpan = charSpans[charIndex];
+                const realChar = currentSpan.dataset.value;
+
+                // VISUAL LOGIC:
+                if (realChar !== " ") {
+                    // 1. Turn on Red "Decoding" mode
+                    currentSpan.classList.add("decoding");
+
+                    // 2. Show Random Japanese Char
+                    currentSpan.innerText = katakana[Math.floor(Math.random() * katakana.length)];
+
+                    // 3. Small delay, then reveal English
+                    setTimeout(() => {
+                        currentSpan.innerText = realChar;
+                        currentSpan.classList.remove("decoding");
+                        currentSpan.classList.add("visible");
+                    }, 80); // 80ms decoding time (very smooth)
+
+                } else {
+                    // It's a space, just show it
+                    currentSpan.classList.add("visible");
+                }
+
+                charIndex++;
+
+                // Random smooth speed (80ms - 150ms)
+                const randomSpeed = Math.floor(Math.random() * (150 - 80 + 1) + 80);
+                setTimeout(loop, randomSpeed);
+
+            } else {
+                // Done Typing
+                cursor.classList.remove("typing");
+                cursor.classList.add("blinking");
+                isDeleting = true;
+                setTimeout(loop, waitTime);
+            }
+        } else {
+            // --- DELETING PHASE ---
+            cursor.classList.remove("blinking");
+            cursor.classList.add("typing");
+
+            if (charIndex > 0) {
+                charIndex--;
+                const span = charSpans[charIndex];
+
+                // Instant invisible
+                span.classList.remove("visible");
+                span.classList.remove("decoding");
+                span.style.opacity = "0";
+
+                // Reset text to original so it's ready for next time
+                if(span.dataset.value !== " ") {
+                    span.innerText = span.dataset.value;
+                }
+
+                setTimeout(loop, eraseSpeed);
+            } else {
+                // Done Deleting
+                isDeleting = false;
+                cursor.classList.remove("typing");
+                cursor.classList.add("blinking");
+
+                // Reset opacities cleanly
+                charSpans.forEach(s => s.style.opacity = "");
+
+                setTimeout(loop, 2000);
+            }
+        }
+    }
+
+    setTimeout(loop, 1000);
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+    const nameElement = document.getElementById("name-cycle");
+
+    const phrases = [
+        "Salman Farsi ’s",
+        "サルマン・ファルシの"
+    ];
+
+    let phraseIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+    const waitTime = 2500;
+
+    function loop() {
+        const currentPhrase = phrases[phraseIndex];
+
+        // 1. Update Text Index
+        if (isDeleting) {
+            charIndex--;
+        } else {
+            charIndex++;
+        }
+
+        nameElement.textContent = currentPhrase.substring(0, charIndex);
+
+        // 2. FONT SWITCHING (The Important Part)
+        if (phraseIndex === 1) {
+            // Japanese Font
+            nameElement.style.fontFamily = "'Noto Sans JP', sans-serif";
+            // Optional: Adjust size slightly if Japanese looks too big/small
+            nameElement.style.fontSize = "0.95em";
+        } else {
+            // English Font (Poppins)
+            nameElement.style.fontFamily = "'Poppins', sans-serif";
+            nameElement.style.fontSize = "1em";
+        }
+
+        // 3. Speed Logic
+        let typeSpeed = 100;
+
+        if (isDeleting) {
+            typeSpeed = 40;
+            nameElement.classList.add("typing");
+            nameElement.classList.remove("blinking");
+        } else {
+            // Humanized Speed
+            typeSpeed = Math.floor(Math.random() * (150 - 80 + 1) + 80);
+            nameElement.classList.add("typing");
+            nameElement.classList.remove("blinking");
+        }
+
+        // 4. Loop Logic
+        if (!isDeleting && charIndex === currentPhrase.length) {
+            isDeleting = true;
+            typeSpeed = waitTime;
+            nameElement.classList.remove("typing");
+            nameElement.classList.add("blinking");
+        } else if (isDeleting && charIndex === 0) {
+            isDeleting = false;
+            phraseIndex = (phraseIndex + 1) % phrases.length;
+            typeSpeed = 500;
+        }
+
+        setTimeout(loop, typeSpeed);
+    }
+
+    loop();
+});
+    </script>
+</body>
+</html>
